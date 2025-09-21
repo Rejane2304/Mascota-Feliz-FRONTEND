@@ -1,0 +1,46 @@
+@use './global.scss' as global;
+
+.navbar {
+  background-color: global.$primary-color;
+  color: global.$text-dark;
+  min-height: 80px;
+  padding: 0 1rem;
+  .navbar-logo {
+    height: 60px;
+    object-fit: contain;
+  }
+  .navbar-links {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    a {
+      color: global.$text-dark;
+      font-weight: 500;
+      text-decoration: none;
+      &:hover {
+        color: global.$secondary-color;
+      }
+    }
+    .navbar-btn {
+      background: transparent;
+      border: 1px solid $secondary-color;
+      color: $text-dark;
+      border-radius: 8px;
+      padding: 0.4em 1em;
+      cursor: pointer;
+      &:hover {
+        background: global.$secondary-color;
+        color: global.$text-light;
+      }
+    }
+  }
+}
+
+@media (max-width: 900px) {
+  .navbar {
+    padding: 0 0.5rem;
+    .navbar-links {
+      gap: 0.5rem;
+    }
+  }
+}
